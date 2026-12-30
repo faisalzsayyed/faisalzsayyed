@@ -15,6 +15,10 @@ and **computational engineering**. Based in Fort Collins, CO.
 - **Computational Optimization** — optimal control, nonlinear programming, 
   large-scale constrained optimization (MATLAB/Python)
 - **CFD & Aerodynamics** — ANSYS Fluent, ICEM CFD, wind tunnel validation
+- **Guidance, Navigation & Control** — GPS/IMU sensor fusion, PD guidance, 
+  inner/outer-loop attitude control in 6-DOF Simulink models
+- **Electric Propulsion Uncertainty** — ion source grid erosion, facility effects, 
+  Latin Hypercube and Sobol sensitivity analysis
 
 ---
 
@@ -26,6 +30,8 @@ and **computational engineering**. Based in Fort Collins, CO.
 | [Rocket Nozzle VVUQ Framework](https://github.com/faisalzsayyed/rocket-nozzle-vvuq) | MATLAB, NASA test data | R² = 0.944, validated vs NASA |
 | [H₂-Electric Propulsion Optimizer](https://github.com/faisalzsayyed/h2-electric-propulsion-optimizer) | MATLAB, fmincon | 20% peak current reduction |
 | [NOx Combustion Modeling](https://github.com/faisalzsayyed/nox-combustion-modeling) | Python, Cantera, GRI-Mech 3.0 | 5-stage PSR parametric sweep |
+| [Quadcopter GN&C Target Interception](https://github.com/faisalzsayyed/quadcopter-gnc-target-interception) | MATLAB/Simulink | 4/4 moving targets intercepted, 157 s ideal / 307 s noisy |
+| [Ion Source Grid Erosion VVUQ](https://github.com/faisalzsayyed/ion-source-grid-erosion-vvuq) | Python, LHS, Sobol | Physics 86% vs facility 13% of life-prediction variance |
 
 ---
 
