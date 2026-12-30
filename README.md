@@ -74,5 +74,6 @@ Combustion · Advanced Fluid Mechanics · Computational Methods*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-faisalzsayyed-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/faisalzsayyed/)
 [![Email](https://img.shields.io/badge/Email-faisalsyed737@gmail.com-D14836?style=flat&logo=gmail)](mailto:faisalsyed737@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-faisalzsayyed.github.io-FF5A36?style=flat&logo=githubpages)](https://faisalzsayyed.github.io)
 
 📍 Fort Collins, Colorado · Open to internship and full-time roles in commercial aerospace · CPT/OPT authorized
